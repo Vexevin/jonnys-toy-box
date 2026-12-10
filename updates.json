@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.14 undo and replay fixes",
+      "stamp": "2026-12-09 23:52",
+      "note": "Undo no longer erases cubes you placed after digging, and recorded replays no longer stall on a timing quirk.",
+      "image": "toys/updates/glass-phoenix-g0-0-14-undo-and-replay-fixes.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.13 code safety checks",
       "stamp": "2026-12-09 22:34",
       "note": "Safety checks for the engine: a boundary check, random round-trip tests for saves and recordings, and an on-demand mutation test.",
