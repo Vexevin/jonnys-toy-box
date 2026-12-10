@@ -12,9 +12,20 @@
     "pointer": {
       "title": "Pointer",
       "page": "toys/pointer.html"
+    },
+    "glass-phoenix": {
+      "title": "Glass Phoenix",
+      "page": "toys/glass-phoenix.html"
     }
   },
   "updates": [
+    {
+      "game": "glass-phoenix",
+      "name": "G0.0.13 code safety checks",
+      "stamp": "2026-12-09 22:34",
+      "note": "Safety checks for the engine: a boundary check, random round-trip tests for saves and recordings, and an on-demand mutation test.",
+      "image": "toys/updates/glass-phoenix-g0-0-13-code-safety-checks.jpg"
+    },
     {
       "game": "stonewake",
       "name": "0.2.32 — Golems",
