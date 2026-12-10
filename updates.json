@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.15 air chunk re-mesh fix",
+      "stamp": "2026-12-10 02:28",
+      "note": "G0.0.15 stops wasted re-meshing of empty air chunks.",
+      "image": null
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.14 undo and replay fixes",
       "stamp": "2026-12-09 23:52",
       "note": "Undo no longer erases cubes you placed after digging, and recorded replays no longer stall on a timing quirk.",
