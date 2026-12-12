@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.26 populated slice M1",
+      "stamp": "2026-12-12 10:08",
+      "note": "Populated Playtest Slice M1: the engine can now load static GLB models, draw them in a new prop pass, and place a small village with a Chief and a Shopkeeper you can talk to with E (off by default while the slice is built out).",
+      "image": "toys/updates/glass-phoenix-g0-0-26-populated-slice-m1.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.25 walled squares",
       "stamp": "2026-12-12 06:02",
       "note": "Walled squares: each square of the test world now sits behind privacy walls that load the next square before you cross, with smooth crossings and opal crystals that no longer stall streaming.",
