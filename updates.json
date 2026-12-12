@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.25 walled squares",
+      "stamp": "2026-12-12 06:02",
+      "note": "Walled squares: each square of the test world now sits behind privacy walls that load the next square before you cross, with smooth crossings and opal crystals that no longer stall streaming.",
+      "image": "toys/updates/glass-phoenix-g0-0-25-walled-squares.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.15 air chunk re-mesh fix",
       "stamp": "2026-12-10 02:28",
       "note": "G0.0.15 stops wasted re-meshing of empty air chunks.",
