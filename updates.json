@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.27 M1 village ground & asset home",
+      "stamp": "2026-12-12 15:12",
+      "note": "Village stamps now flatten the ground a pillar per frame and clear flora under the buildings; the 39-file slice kit lives in a permanent, backed-up home (slice off by default).",
+      "image": "toys/updates/glass-phoenix-g0-0-27-m1-village-ground-asset-home.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.26 populated slice M1",
       "stamp": "2026-12-12 10:08",
       "note": "Populated Playtest Slice M1: the engine can now load static GLB models, draw them in a new prop pass, and place a small village with a Chief and a Shopkeeper you can talk to with E (off by default while the slice is built out).",
