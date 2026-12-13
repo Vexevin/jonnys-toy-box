@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.35 Kitbashed RNG guns M1",
+      "stamp": "2026-12-13 14:28",
+      "note": "Kitbashed RNG guns M1: seeded level-scaled rolls from 19 parts (480 combos), an Arm Buster with a heat meter and overheat, and a quick test range.",
+      "image": "toys/updates/glass-phoenix-g0-0-35-kitbashed-rng-guns-m1.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.34",
       "stamp": "2026-12-13 11:11",
       "note": "Two new rides: the #2 Truck and the 6-wheel #3 Cargo Hauler, with swappable 1U crates, 2U pods and a 4U cargo module.",
