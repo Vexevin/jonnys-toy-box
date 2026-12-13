@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.30 #1 ATV + ride height",
+      "stamp": "2026-12-12 22:05",
+      "note": "The #1 ATV crawler joins the garage: pick it in Vehicle Settings > Tuning (F6), raise or slam it with a 0-45 degree ride-height slider, and repaint it in three colour slots. Parked rigs now lean onto all four tyres on slopes.",
+      "image": "toys/updates/glass-phoenix-g0-0-30-1-atv-ride-height.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.29 depth & shading pass",
       "stamp": "2026-12-12 20:26",
       "note": "New depth and shading look, on by default: softer sky light, distance and height fog, and darker shading where props meet the ground. Turn it off with render.depth_shade = false.",
