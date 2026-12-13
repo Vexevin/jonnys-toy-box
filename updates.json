@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.28 M2 living world",
+      "stamp": "2026-12-12 19:04",
+      "note": "The populated slice comes alive: grazers and crystal hoppers roam the wilds, Reaver-Drones, Red-Tech Skeletons and Ruin Golems fight back, plus XP, perks, skills, loot, a shop and the Chief's hunt quest (slice off by default).",
+      "image": "toys/updates/glass-phoenix-g0-0-28-m2-living-world.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.27 M1 village ground & asset home",
       "stamp": "2026-12-12 15:12",
       "note": "Village stamps now flatten the ground a pillar per frame and clear flora under the buildings; the 39-file slice kit lives in a permanent, backed-up home (slice off by default).",
