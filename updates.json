@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.36 Shared kit roll core",
+      "stamp": "2026-12-13 15:33",
+      "note": "Guns and the coming Multitool now share one part roller; gun rolls are unchanged.",
+      "image": "toys/updates/glass-phoenix-g0-0-36-shared-kit-roll-core.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.35 Kitbashed RNG guns M1",
       "stamp": "2026-12-13 14:28",
       "note": "Kitbashed RNG guns M1: seeded level-scaled rolls from 19 parts (480 combos), an Arm Buster with a heat meter and overheat, and a quick test range.",
