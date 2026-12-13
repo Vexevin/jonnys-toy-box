@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.31 M3a Dungeon",
+      "stamp": "2026-12-13 06:03",
+      "note": "A dungeon now opens near the village: walk down into the Theme A brick halls, fight the guards and a tougher Ruin Golem boss, open the vault chest for a crystal shard and 50 XP, and take the exit pad back out. The Chief's new shard quest rebuilds the village well and gate (slice on).",
+      "image": "toys/updates/glass-phoenix-g0-0-31-m3a-dungeon.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.30 #1 ATV + ride height",
       "stamp": "2026-12-12 22:05",
       "note": "The #1 ATV crawler joins the garage: pick it in Vehicle Settings > Tuning (F6), raise or slam it with a 0-45 degree ride-height slider, and repaint it in three colour slots. Parked rigs now lean onto all four tyres on slopes.",
