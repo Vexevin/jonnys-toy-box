@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.32 M3b Audio",
+      "stamp": "2026-12-13 07:11",
+      "note": "The Populated Playtest Slice now has sound: village, wilds and dungeon ambience crossfade by zone, plus engine loop, footsteps and cues for chests, pickups, quests, shops and fights.",
+      "image": "toys/updates/glass-phoenix-g0-0-32-m3b-audio.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.31 M3a Dungeon",
       "stamp": "2026-12-13 06:03",
       "note": "A dungeon now opens near the village: walk down into the Theme A brick halls, fight the guards and a tougher Ruin Golem boss, open the vault chest for a crystal shard and 50 XP, and take the exit pad back out. The Chief's new shard quest rebuilds the village well and gate (slice on).",
