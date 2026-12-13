@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.34",
+      "stamp": "2026-12-13 11:11",
+      "note": "Two new rides: the #2 Truck and the 6-wheel #3 Cargo Hauler, with swappable 1U crates, 2U pods and a 4U cargo module.",
+      "image": "toys/updates/glass-phoenix-g0-0-34.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.33 HUD speed fix + dungeon audio",
       "stamp": "2026-12-13 09:30",
       "note": "Driving through the Populated Slice is smooth again (76 to 480 fps at 3440x1440), and the dungeon ambience now fades in as you reach the mouth.",
