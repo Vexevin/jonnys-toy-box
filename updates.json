@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.29 depth & shading pass",
+      "stamp": "2026-12-12 20:26",
+      "note": "New depth and shading look, on by default: softer sky light, distance and height fog, and darker shading where props meet the ground. Turn it off with render.depth_shade = false.",
+      "image": "toys/updates/glass-phoenix-g0-0-29-depth-shading-pass.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.28 M2 living world",
       "stamp": "2026-12-12 19:04",
       "note": "The populated slice comes alive: grazers and crystal hoppers roam the wilds, Reaver-Drones, Red-Tech Skeletons and Ruin Golems fight back, plus XP, perks, skills, loot, a shop and the Chief's hunt quest (slice off by default).",
