@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.37 Multitool part randomizer",
+      "stamp": "2026-12-13 17:38",
+      "note": "The Multitool now rolls its own parts (emitter, power cell, cooler, lens) on the shared part roller, placeholder stats; gun rolls are unchanged.",
+      "image": "toys/updates/glass-phoenix-g0-0-37-multitool-part-randomizer.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.36 Shared kit roll core",
       "stamp": "2026-12-13 15:33",
       "note": "Guns and the coming Multitool now share one part roller; gun rolls are unchanged.",
