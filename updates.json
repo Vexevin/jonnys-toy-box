@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.38 Quality Pass",
+      "stamp": "2026-12-17 22:30",
+      "note": "Full 11-step Quality Pass: textured terrain, sky and lighting readability, walk camera clearance, target beam, biome polish, and live ATV tire tracks.",
+      "image": "toys/updates/glass-phoenix-g0-0-38-quality-pass.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.37 Multitool part randomizer",
       "stamp": "2026-12-13 17:38",
       "note": "The Multitool now rolls its own parts (emitter, power cell, cooler, lens) on the shared part roller, placeholder stats; gun rolls are unchanged.",
