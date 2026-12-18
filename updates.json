@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.40 Terrain Definition Pass",
+      "stamp": "2026-12-18 09:15",
+      "note": "4-pass Terrain Definition (Smooth, Rough, Fine, Top Cover) behind default-OFF switches, 0.5 km+ organic biomes when ON, and slope-rooted 3D flora stand-ins.",
+      "image": "toys/updates/glass-phoenix-g0-0-40-terrain-definition-pass.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.38 Quality Pass",
       "stamp": "2026-12-17 22:30",
       "note": "Full 11-step Quality Pass: textured terrain, sky and lighting readability, walk camera clearance, target beam, biome polish, and live ATV tire tracks.",
