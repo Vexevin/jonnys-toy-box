@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.42 - 28 m Sea Level, Moisture & Hybrid Water",
+      "stamp": "2026-12-18 15:02",
+      "note": "Landed 28 m sea beds, gentle sand beaches, moisture field, flowing hybrid water, wet-sand shoreline, and transparent water surface with swells, foam rings, and V-wakes (OFF by default).",
+      "image": "toys/updates/glass-phoenix-g0-0-42-28-m-sea-level-moisture-hybrid-water.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.41 Material Roughness & Road-Only Smoothing",
       "stamp": "2026-12-18 10:33",
       "note": "Per-material terrain roughness is now live by default: cracked blocky rock ledges, soft rolling sand, chunky grass/dirt with half-buried boulders and logs, and smoothing focused on roads and spawn.",
