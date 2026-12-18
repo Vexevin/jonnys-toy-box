@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.41 Material Roughness & Road-Only Smoothing",
+      "stamp": "2026-12-18 10:33",
+      "note": "Per-material terrain roughness is now live by default: cracked blocky rock ledges, soft rolling sand, chunky grass/dirt with half-buried boulders and logs, and smoothing focused on roads and spawn.",
+      "image": "toys/updates/glass-phoenix-g0-0-41-material-roughness-road-only-smoothing.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.40 Terrain Definition Pass",
       "stamp": "2026-12-18 09:15",
       "note": "4-pass Terrain Definition (Smooth, Rough, Fine, Top Cover) behind default-OFF switches, 0.5 km+ organic biomes when ON, and slope-rooted 3D flora stand-ins.",
