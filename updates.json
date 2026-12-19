@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.45 — Wild Terrain Roughness V2",
+      "stamp": "2026-12-18 21:16",
+      "note": "Upgrades per-material wild terrain roughness with stepped rock, smoother wind-carved sand, and half-buried boulders and logs (off by default in gp.cfg).",
+      "image": "toys/updates/glass-phoenix-g0-0-45-wild-terrain-roughness-v2.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.44 - Mountain Waterfalls & Downhill Rapids",
       "stamp": "2026-12-18 20:04",
       "note": "Mountain waterfalls and downhill rapids from the high peaks down to the sea, with foamy plunge pools and mist clouds (off by default; parked roads untouched).",
