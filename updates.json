@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.44 - Mountain Waterfalls & Downhill Rapids",
+      "stamp": "2026-12-18 20:04",
+      "note": "Mountain waterfalls and downhill rapids from the high peaks down to the sea, with foamy plunge pools and mist clouds (off by default; parked roads untouched).",
+      "image": "toys/updates/glass-phoenix-g0-0-44-mountain-waterfalls-downhill-rapids.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.43 - Grass & Bush Cover + Grass Density Slider",
       "stamp": "2026-12-18 17:46",
       "note": "Moisture-driven GPU grass carpet with walk/drive bend-aside, map-wide biome bushes/ferns/reeds, and a live 0-100% Grass Density slider in Graphics Options.",
