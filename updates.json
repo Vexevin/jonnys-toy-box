@@ -21,6 +21,13 @@
   "updates": [
     {
       "game": "glass-phoenix",
+      "name": "G0.0.43 - Grass & Bush Cover + Grass Density Slider",
+      "stamp": "2026-12-18 17:46",
+      "note": "Moisture-driven GPU grass carpet with walk/drive bend-aside, map-wide biome bushes/ferns/reeds, and a live 0-100% Grass Density slider in Graphics Options.",
+      "image": "toys/updates/glass-phoenix-g0-0-43-grass-bush-cover-grass-density-slider.jpg"
+    },
+    {
+      "game": "glass-phoenix",
       "name": "G0.0.42 - 28 m Sea Level, Moisture & Hybrid Water",
       "stamp": "2026-12-18 15:02",
       "note": "Landed 28 m sea beds, gentle sand beaches, moisture field, flowing hybrid water, wet-sand shoreline, and transparent water surface with swells, foam rings, and V-wakes (OFF by default).",
